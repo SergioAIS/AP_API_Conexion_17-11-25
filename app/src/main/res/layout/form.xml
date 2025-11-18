@@ -44,7 +44,7 @@
         app:layout_constraintTop_toBottomOf="@+id/etDescripcion" />
 
     <ListView
-        android:id="@+id/lvProductos"
+        android:id="@+id/listViewProductos"
         android:layout_width="409dp"
         android:layout_height="575dp"
         tools:layout_editor_absoluteX="1dp"

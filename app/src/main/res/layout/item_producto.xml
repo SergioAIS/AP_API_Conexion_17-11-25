@@ -22,14 +22,6 @@
             android:textStyle="bold" />
 
         <TextView
-            android:id="@+id/tvDescripcionRol"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Descripción"
-            android:textSize="14sp"
-            android:layout_marginTop="4dp"/>
-
-        <TextView
             android:id="@+id/tvPrecio"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
